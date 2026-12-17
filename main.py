@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Sorry I'm 23 minutes late: my Roomba vacuumed up my left shoe "
-    "and carried it around the kitchen for 20 minutes before I caught it."
+    "Sorry I'm 23 minutes late: my Roomba ate my left shoe, then spent "
+    "20 minutes parading it around the kitchen like it had won a trophy."
 )
 
 
